@@ -5,7 +5,7 @@
 ### **1. Downloading the Plugin**
 To download the latest version of **SwissLP's Simple Managing Plugin**:
 
-1. Visit the [[official GitHub repository](https://github.com/SWISSLP/SwissLPsSimpleManagingPlugin/wiki/_new?wiki%5Bname%5D=_Footer#)](#).  
+1. Visit the [[official GitHub repository](https://github.com/SWISSLP/SwissLPsSimpleManagingPlugin/wiki/_new?wiki%5Bname%5D=_Footer#).  
 2. Navigate to the **Releases** section.
 3. Download the latest `.jar` file (e.g., `SwissLPs_SimpleManagingPlugin.jar`).
 4. Save the file to a known location on your computer.
@@ -101,4 +101,4 @@ Here’s how to use the commands provided by the plugin. Only players with admin
 ---
 
 ### **Contact and Support**
-For additional support, please visit the [[GitHub repository](https://github.com/SWISSLP/SwissLPsSimpleManagingPlugin/wiki/_new?wiki%5Bname%5D=_Footer#)](#) or open an issue in the repository's **Issues** section. SwissLP will respond as soon as possible.
+For additional support, please visit the [[GitHub repository](https://github.com/SWISSLP/SwissLPsSimpleManagingPlugin/wiki/_new?wiki%5Bname%5D=_Footer#)] or open an issue in the repository's **Issues** section. SwissLP will respond as soon as possible.
